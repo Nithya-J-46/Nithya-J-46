@@ -117,7 +117,6 @@ Always learning and building projects in:
 https://linkedin.com/in/nithyasubhashini
 
 🌐 Portfolio:
-https://nithyasubhashini-j.vercel.app
 
 🐙 GitHub:
 https://github.com/Nithya-J-46
